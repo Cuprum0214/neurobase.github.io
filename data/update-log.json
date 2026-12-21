@@ -1,12 +1,26 @@
 {
   "meta": {
     "version": 1,
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-21",
     "note": "同步记录与待审队列；仅追加，不覆盖历史。",
-    "last_run": "run-20261214192323795",
-    "last_status": "ok"
+    "last_run": "run-20261221104036025",
+    "last_status": "degraded"
   },
   "runs": [
+    {
+      "id": "run-20261221104036025",
+      "started_at": "2026-12-21T10:40:36.025Z",
+      "finished_at": "2026-12-21T10:40:37.632Z",
+      "trigger": "manual",
+      "mode": "online",
+      "checked": 13,
+      "changed": 0,
+      "queued": 0,
+      "links_checked": 0,
+      "links_failed": 0,
+      "status": "degraded",
+      "note": "Crossref 请求失败，已降级为本地核对：HTTP 429"
+    },
     {
       "id": "run-20261214192323795",
       "started_at": "2026-12-14T19:23:23.795Z",
