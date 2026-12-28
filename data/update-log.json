@@ -1,12 +1,26 @@
 {
   "meta": {
     "version": 1,
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-28",
     "note": "同步记录与待审队列；仅追加，不覆盖历史。",
-    "last_run": "run-20261221104036025",
-    "last_status": "degraded"
+    "last_run": "run-20261228113712941",
+    "last_status": "ok"
   },
   "runs": [
+    {
+      "id": "run-20261228113712941",
+      "started_at": "2026-12-28T11:37:12.941Z",
+      "finished_at": "2026-12-28T11:37:13.465Z",
+      "trigger": "manual",
+      "mode": "online",
+      "checked": 13,
+      "changed": 0,
+      "queued": 0,
+      "links_checked": 0,
+      "links_failed": 0,
+      "status": "ok",
+      "note": ""
+    },
     {
       "id": "run-20261221104036025",
       "started_at": "2026-12-21T10:40:36.025Z",
